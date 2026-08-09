@@ -1,0 +1,37 @@
+{
+  "index_patterns": ["meridian-*"],
+  "template": {
+    "mappings": {
+      "dynamic": "strict",
+      "properties": {
+        "@timestamp": { "type": "date" },
+        "domain": { "type": "keyword" },
+        "source": { "type": "keyword" },
+        "event": { "type": "keyword" },
+        "id": { "type": "keyword" },
+        "amount": { "type": "double" },
+        "currency": { "type": "keyword" },
+        "country": { "type": "keyword" },
+        "card_present": { "type": "boolean" },
+        "merchant": { "type": "keyword" },
+        "status": { "type": "keyword" },
+        "reason": { "type": "keyword" },
+        "user": { "type": "keyword" },
+        "channel": { "type": "keyword" },
+        "result": { "type": "keyword" },
+        "ip": { "type": "ip" },
+        "geojson": {
+          "properties": {
+            "location": { "type": "geo_point" },
+            "country_name": { "type": "keyword" }
+          }
+        },
+        "atm_id": { "type": "keyword" },
+        "city": { "type": "keyword" },
+        "op": { "type": "keyword" },
+        "raw_message": { "type": "text" },
+        "error_reason": { "type": "keyword" }
+      }
+    }
+  }
+}
